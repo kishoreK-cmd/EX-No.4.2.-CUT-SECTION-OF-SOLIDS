@@ -11,37 +11,34 @@ To create the solid model from given drawing and section the solid model
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch
+1.Now create a new file and give create sketch.
+2. Draw a line 1.501mm and a circle 2.113mm.
+3. <img width="1920" height="1080" alt="Screenshot 2026-11-28 222041" src="https://github.com/user-attachments/assets/6a1fa267-db76-4547-a178-329f07ac783c" />
+4. And draw a line from the end of the circle to 1.148mm and draw a circle upto that point.
+4.<img width="1920" height="1080" alt="Screenshot 2026-11-28 222602" src="https://github.com/user-attachments/assets/35e7278e-b309-4415-a4f0-acd8cbef9577" />
+5. Then draw line like the glass at bottom and by using the sketch dimension make the distance.
+6. <img width="1920" height="1080" alt="Screenshot 2026-11-28 222812" src="https://github.com/user-attachments/assets/37dc2a11-01be-4c68-8028-a7db837a6131" />
+7. Trim the unwanted parts.
+8. <img width="1920" height="1080" alt="Screenshot 2026-11-28 223038" src="https://github.com/user-attachments/assets/53de33b3-4bec-478e-bb83-b44356d08429" />
+9. Now by using the revolve option make as a full glass.
+10. <img width="1920" height="1080" alt="Screenshot 2026-11-28 223314" src="https://github.com/user-attachments/assets/709b2b19-8d4a-444a-9d57-9305839a506b" />
+11. Now give finish sketch and complete it.
+12. <img width="1920" height="1080" alt="Screenshot 2026-11-28 223523" src="https://github.com/user-attachments/assets/064aa14d-bb85-4fa8-b15b-b1c8482bd6a1" />
 
-![image](https://user-images.githubusercontent.com/113594316/198826239-a3d6ffd5-d409-46b0-ba88-3312e89e9834.png)
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
 
-![image](https://user-images.githubusercontent.com/113594316/198826244-f377f387-16af-4f89-a57d-1808083ce178.png)
 
-5.	Use inspect feature to measure the dimensions of sketch.
 
-![image](https://user-images.githubusercontent.com/113594316/198826250-0e2f4985-18d7-4a07-8b1e-9c9fab11ea41.png)
 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198826257-ccfcfd0c-040a-459e-bb9f-93c375f9177f.png)
-
-7.Use extrude option to convert 3D model from sketch
-
-![image](https://user-images.githubusercontent.com/113594316/198826270-d55912b8-0a02-4b36-acb2-02e9b4b328fd.png)
-
- 8.Use revolve option to convert 2D to 3D.
- 
- ![image](https://user-images.githubusercontent.com/113594316/198826282-7a4844a8-0cb2-4573-8940-9a60356b7d04.png)
-
-## INPUT:
-
-![image](https://user-images.githubusercontent.com/113594316/199409656-c021c100-857a-4ae4-9752-9ae59465c9c2.png)
 
 ## OUTPUT:
+<img width="1920" height="1080" alt="Screenshot 2026-11-28 223523" src="https://github.com/user-attachments/assets/82c9cae2-a810-4b56-90ad-bf5ed17ae59d" />
+<img width="1920" height="1080" alt="Screenshot 2026-11-28 223504" src="https://github.com/user-attachments/assets/630b1ef6-9aea-4b6e-b127-4b5047a97733" />
+
+
+
+
+
 
 
 ## RESULT:
